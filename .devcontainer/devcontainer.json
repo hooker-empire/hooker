@@ -1,0 +1,13 @@
+{
+    "name": "Hooker Dev Container",
+    "build": {
+      "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+      "vscode": {
+        "extensions": ["esbenp.prettier-vscode"]
+      }
+    },
+    "postCreateCommand": "npm install"
+  }
+  
