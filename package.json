@@ -1,0 +1,24 @@
+{
+  "name": "hooker",
+  "version": "1.0.0",
+  "description": "## Overview Hooker is a **dark-themed** web application integrating **GoHighLevel (GHL)** with **Google Apps Script** and **Meta Business Login**. It logs leads, contacts, appointments, and other data into Google Sheets while enabling business authentication with Meta.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@shadcn/ui": "^0.0.4",
+    "framer-motion": "^12.4.10",
+    "next": "^15.2.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.0.9"
+  }
+}
